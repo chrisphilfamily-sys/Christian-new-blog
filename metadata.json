@@ -1,0 +1,6 @@
+{
+  "name": "Grace & Truth - Christian Blogging Platform",
+  "description": "A Christian blogging platform prototype featuring Reader article browsing, Guest Writer submissions with AI devotional tools, and Administrator editorial review workflow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
